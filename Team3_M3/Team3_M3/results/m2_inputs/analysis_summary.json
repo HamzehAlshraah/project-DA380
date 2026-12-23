@@ -1,0 +1,102 @@
+{
+  "audit": {
+    "source_rows": 5000,
+    "source_columns": 57,
+    "unique_patient_ids": 5000,
+    "duplicate_patient_ids": 0,
+    "parsed_timestamp_counts": {
+      "ActualArrivalTime": 5000,
+      "CheckInTime": 5000,
+      "TriageCompleteTime": 5000,
+      "ProviderStartTime": 5000,
+      "ProviderEndTime": 5000,
+      "TestsCompleteTime": 5000,
+      "DischargeTime": 5000
+    },
+    "dates_observed": 91,
+    "abandonment_records_available": false,
+    "note": "No explicit left-queue indicator or patience-time observation is present. Dataset is used as previously accepted by the team; written instructor approval evidence remains TODO."
+  },
+  "best_fits": {
+    "Interarrival_within_day": {
+      "distribution": "Gamma",
+      "params": [
+        1.2681029156716506,
+        0.0,
+        8.265475438362987
+      ],
+      "n": 4642
+    },
+    "Triage_service_bounded": {
+      "distribution": "Scaled_Uniform",
+      "params": [
+        1.988870683,
+        4.003621667
+      ],
+      "n": 5000,
+      "support": [
+        1.988870683,
+        5.99249235
+      ]
+    },
+    "Consultation_service": {
+      "distribution": "Weibull",
+      "params": [
+        2.198294526168608,
+        0.0,
+        21.159564974196236
+      ],
+      "n": 5000
+    },
+    "Post_provider_tests_delay_proxy": {
+      "distribution": "Lognormal",
+      "params": [
+        0.570360220234035,
+        0.0,
+        46.938012664444045
+      ],
+      "n": 3510
+    },
+    "Post_tests_discharge_delay_proxy": {
+      "distribution": "Exponential",
+      "params": [
+        0.0,
+        44.6992
+      ],
+      "n": 5000
+    }
+  },
+  "arrival_process_tests": {
+    "hourly_chi_square_statistic": 835.7375999999999,
+    "hourly_chi_square_pvalue": 4.265811964352457e-173,
+    "hourly_counts": {
+      "7": 160,
+      "8": 575,
+      "9": 536,
+      "10": 551,
+      "11": 546,
+      "12": 579,
+      "13": 566,
+      "14": 542,
+      "15": 562,
+      "16": 377,
+      "17": 6
+    },
+    "daily_count_mean": 54.94505494505494,
+    "daily_count_variance": 59.03028083028084,
+    "daily_overdispersion_variance_mean_ratio": 1.0743511111111113,
+    "daily_overdispersed_vs_poisson_descriptive": true,
+    "interpretation": "Rejects constant hourly arrival intensity if p<0.05; overdispersion ratio >1 indicates daily count variance exceeds Poisson mean. 15-minute variance/mean ratios are reported per bin; these are diagnostics, not proof of a Poisson process.",
+    "15min_bin_variance_mean_ratio_mean": 1.0353294332004528,
+    "15min_bin_variance_mean_ratio_median": 0.9955665024630542,
+    "15min_bins_ratio_below_1": 20,
+    "15min_bins_ratio_above_1": 20
+  },
+  "real_data_kpis_file": "real_data_kpis.csv",
+  "capacity_analysis_files": [
+    "capacity_wait_grouped.csv",
+    "capacity_wait_correlations.csv"
+  ],
+  "bootstrap_replicates": 999,
+  "patience": "not observable in dataset"
+}

@@ -1,0 +1,72 @@
+Column,Description,Data_Type,Missing_Count,Missing_Percent,Unique_Values,Origin
+PatientID,Unique synthetic patient/encounter identifier.,object,0,0.0,5000,Original dataset
+AgeGroup,Patient age category.,object,0,0.0,4,Original dataset
+Department,Hospital department associated with the encounter.,object,0,0.0,10,Original dataset
+AppointmentType,Type of appointment/visit.,object,0,0.0,4,Original dataset
+InsuranceType,Insurance/payment category; may be missing.,object,978,19.56,4,Original dataset
+ArrivalMethod,"How the patient arrived (e.g., walk-in, scheduled, emergency).",object,0,0.0,3,Original dataset
+VisitDate,Visit date as supplied in the source dataset.,object,0,0.0,91,Original dataset
+AppointmentTime,Scheduled appointment datetime as supplied.,object,0,0.0,2610,Original dataset
+ActualArrivalTime,Actual arrival datetime; primary arrival timestamp for arrival analysis.,object,0,0.0,4733,Original dataset
+CheckInTime,Check-in datetime.,object,0,0.0,4746,Original dataset
+TriageCompleteTime,Triage completion datetime.,object,0,0.0,4755,Original dataset
+ProviderStartTime,Provider consultation start datetime.,object,0,0.0,4772,Original dataset
+ProviderEndTime,Provider consultation end datetime.,object,0,0.0,4761,Original dataset
+TestsCompleteTime,Tests completion datetime; may be identical to provider end when no interval is recorded.,object,0,0.0,4794,Original dataset
+DischargeTime,Discharge datetime.,object,0,0.0,4795,Original dataset
+TriageCategory,Recorded triage urgency category.,object,0,0.0,5,Original dataset
+ReasonForVisit,Categorical encounter descriptor supplied in the original dataset.,object,0,0.0,10,Original dataset
+TestsOrdered,Recorded test type; missing does not necessarily mean no tests.,object,1490,29.8,10,Original dataset
+ConsultationNeeded,Boolean/indicator field supplied in the original dataset.,bool,0,0.0,2,Original dataset
+ProviderID,Categorical encounter descriptor supplied in the original dataset.,object,0,0.0,50,Original dataset
+RoomNumber,Categorical encounter descriptor supplied in the original dataset.,object,0,0.0,60,Original dataset
+FacilityOccupancyRate,Numeric measure supplied in the original dataset; see column name and source documentation.,float64,0,0.0,66,Original dataset
+ProvidersOnShift,Number of providers on shift recorded for the encounter.,int64,0,0.0,7,Original dataset
+NursesOnShift,Number of nurses on shift recorded for the encounter.,int64,0,0.0,13,Original dataset
+StaffToPatientRatio,Numeric measure supplied in the original dataset; see column name and source documentation.,float64,0,0.0,41,Original dataset
+ArrivalDateTime,Additional source field; values appear as time-like strings and are not used as canonical arrival datetime.,object,0,0.0,4680,Original dataset
+RegistrationTime,Additional source timestamp-like field; high missingness and format differs from canonical timestamps.,object,3511,70.22,1475,Original dataset
+AssignedDepartment,Categorical encounter descriptor supplied in the original dataset.,object,0,0.0,10,Original dataset
+FirstSeenByNurseTime,Additional source timestamp-like field; not used as canonical datetime.,object,0,0.0,4652,Original dataset
+DoctorOrProcedureStartTime,Additional source timestamp-like field; not used as canonical datetime.,object,0,0.0,4651,Original dataset
+IsRegistered,Boolean/indicator field supplied in the original dataset.,int64,0,0.0,2,Original dataset
+IsOnlineBooking,Boolean/indicator field supplied in the original dataset.,int64,0,0.0,2,Original dataset
+BookingType,Categorical encounter descriptor supplied in the original dataset.,object,0,0.0,2,Original dataset
+Year,Calendar/time feature supplied in the original dataset.,int64,0,0.0,1,Original dataset
+Month,Calendar/time feature supplied in the original dataset.,object,0,0.0,3,Original dataset
+Day,Calendar/time feature supplied in the original dataset.,int64,0,0.0,31,Original dataset
+DayOfWeek,Calendar/time feature supplied in the original dataset.,object,0,0.0,7,Original dataset
+IsWeekend,Calendar/time feature supplied in the original dataset.,bool,0,0.0,2,Original dataset
+Quarter,Calendar/time feature supplied in the original dataset.,int64,0,0.0,1,Original dataset
+ArrivalDelayTime,Numeric measure supplied in the original dataset; see column name and source documentation.,float64,0,0.0,2674,Original dataset
+RegistrationWaitTimeTime,Source-provided registration wait duration in minutes; only available for a subset.,float64,3511,70.22,1489,Original dataset
+RegistrationToCheckInTime,Source-provided interval in minutes; negative values are flagged and retained.,float64,3511,70.22,1489,Original dataset
+CheckInToNurseTime,Source-provided interval in minutes; negative values are flagged and retained.,float64,0,0.0,5000,Original dataset
+NurseToTriageCompleteTime,Source-provided interval in minutes.,float64,0,0.0,4999,Original dataset
+TriageToProviderStartTime,Source-provided interval in minutes.,float64,0,0.0,3545,Original dataset
+ConsultationDurationTime,Source-provided provider consultation duration in minutes; primary service-time candidate.,float64,0,0.0,1776,Original dataset
+ProviderEndToTestsCompleteTime,Source-provided interval in minutes; zero may indicate no separately timed interval.,float64,0,0.0,2569,Original dataset
+TestsToDischargeTime,Source-provided interval in minutes.,float64,0,0.0,2957,Original dataset
+TotalTimeInHospital,Source-provided total time in hospital in minutes.,float64,0,0.0,4255,Original dataset
+TotalDelayTime,Source-provided total delay in minutes; not automatically equal to total queue waiting.,float64,0,0.0,4276,Original dataset
+ArrivalHour,Calendar/time feature supplied in the original dataset.,int64,0,0.0,11,Original dataset
+ArrivalDayOfWeek,Calendar/time feature supplied in the original dataset.,int64,0,0.0,7,Original dataset
+ArrivalMonth,Calendar/time feature supplied in the original dataset.,int64,0,0.0,3,Original dataset
+OccupancyRateBin,Categorical bin supplied in the original dataset.,object,0,0.0,4,Original dataset
+ProvidersOnShiftBin,Categorical bin supplied in the original dataset.,object,0,0.0,4,Original dataset
+NursesOnShiftBin,Categorical bin supplied in the original dataset.,object,0,0.0,4,Original dataset
+StaffPatientRatioBin,Categorical bin supplied in the original dataset.,object,0,0.0,4,Original dataset
+AppointmentTime_Parsed,Parsed datetime version of AppointmentTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,2610,Derived in M2 Step 1
+ActualArrivalTime_Parsed,Parsed datetime version of ActualArrivalTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4733,Derived in M2 Step 1
+CheckInTime_Parsed,Parsed datetime version of CheckInTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4746,Derived in M2 Step 1
+TriageCompleteTime_Parsed,Parsed datetime version of TriageCompleteTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4755,Derived in M2 Step 1
+ProviderStartTime_Parsed,Parsed datetime version of ProviderStartTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4772,Derived in M2 Step 1
+ProviderEndTime_Parsed,Parsed datetime version of ProviderEndTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4761,Derived in M2 Step 1
+TestsCompleteTime_Parsed,Parsed datetime version of TestsCompleteTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4794,Derived in M2 Step 1
+DischargeTime_Parsed,Parsed datetime version of DischargeTime; created in M2 Step 1 using day-month-year hour:minute format.,object,0,0.0,4795,Derived in M2 Step 1
+ConsultationDuration_FromTimestamps_Min,Derived difference ProviderEndTime minus ProviderStartTime in minutes; audit cross-check.,float64,0,0.0,50,Derived in M2 Step 1
+ConsultationDuration_Discrepancy_Min,"Absolute difference between source consultation duration and timestamp-derived duration, in minutes.",float64,0,0.0,60,Derived in M2 Step 1
+Flag_Negative_RegistrationToCheckIn,Boolean data-quality flag; True means the corresponding source duration is negative. Row is retained.,bool,0,0.0,2,Derived in M2 Step 1
+Flag_Negative_CheckInToNurse,Boolean data-quality flag; True means the corresponding source duration is negative. Row is retained.,bool,0,0.0,2,Derived in M2 Step 1
+Flag_Negative_ArrivalDelay,Boolean data-quality flag; True means the corresponding source duration is negative. Row is retained.,bool,0,0.0,2,Derived in M2 Step 1
+Flag_Negative_TotalDelay,Boolean data-quality flag; True means the corresponding source duration is negative. Row is retained.,bool,0,0.0,2,Derived in M2 Step 1

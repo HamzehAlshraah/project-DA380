@@ -1,0 +1,49 @@
+{
+  "Interarrival_within_day": {
+    "distribution": "Gamma",
+    "params": [
+      1.2681029156716506,
+      0.0,
+      8.265475438362987
+    ],
+    "n": 4642
+  },
+  "Triage_service_bounded": {
+    "distribution": "Scaled_Uniform",
+    "params": [
+      1.988870683,
+      4.003621667
+    ],
+    "n": 5000,
+    "support": [
+      1.988870683,
+      5.99249235
+    ]
+  },
+  "Consultation_service": {
+    "distribution": "Weibull",
+    "params": [
+      2.198294526168608,
+      0.0,
+      21.159564974196236
+    ],
+    "n": 5000
+  },
+  "Post_provider_tests_delay_proxy": {
+    "distribution": "Lognormal",
+    "params": [
+      0.570360220234035,
+      0.0,
+      46.938012664444045
+    ],
+    "n": 3510
+  },
+  "Post_tests_discharge_delay_proxy": {
+    "distribution": "Exponential",
+    "params": [
+      0.0,
+      44.6992
+    ],
+    "n": 5000
+  }
+}

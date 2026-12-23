@@ -1,0 +1,8 @@
+column,definition,caveat,use_in_model
+InterarrivalWithinDay_Min,Minutes since previous recorded arrival on the same calendar date,Derived from ActualArrivalTime; first arrival each day is missing,Arrival input
+Triage_Service_From_Timestamps_Min,CheckInTime to TriageCompleteTime in minutes,"Broad interval; includes waiting and service, not pure service",Diagnostic only
+Consultation_Service_From_Timestamps_Min,ProviderEndTime minus ProviderStartTime in minutes,Direct consultation service duration,Primary service input
+ProviderEnd_To_TestsComplete_Proxy_Min,TestsCompleteTime minus ProviderEndTime in minutes,Proxy interval; may include waiting and test processing,Sensitivity input only
+TestsComplete_To_Discharge_Proxy_Min,DischargeTime minus TestsCompleteTime in minutes,Post-test/discharge proxy; not a confirmed service duration,Sensitivity/flow only
+Triage_Service_Recorded_Min,Existing NurseToTriageCompleteTime field,Recorded duration; validate against timestamp-derived interval,Candidate triage input
+Consultation_Service_Recorded_Min,Existing ConsultationDurationTime field,Recorded consultation duration; compare with timestamp difference,Candidate consultation input

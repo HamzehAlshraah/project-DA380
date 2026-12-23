@@ -1,0 +1,6 @@
+metric,n,mean_min,median_min,pct_wait_under_5,pct_wait_over_5,source
+Registration wait (observed field),1489,6.0331377509301545,5.982510967,35.930154466084616,64.06984553391538,real dataset
+Check-in to nurse (proxy),4059,4.284480706609017,3.89504865,65.50874599655087,34.49125400344912,real dataset
+Triage complete to provider start,5000,51.725690000095206,38.2,4.88,95.1,real dataset
+Total observed waits (sum of available stage fields),5000,57.000499859947396,43.4755156115,1.18,98.8,real dataset; missing registration values and negative intervals excluded per component; partial sum only
+Time in system,5000,164.21282666647403,156.95833334999998,,,TotalTimeInHospital

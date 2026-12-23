@@ -1,0 +1,4 @@
+technique,var_without,var_with,reduction_pct
+Common random numbers (difference 5 vs 6 providers),909.5925141925708,92.94578868041181,89.78160140610676
+Antithetic variates (mean of a pair),261.7434661879903,107.04516367237613,59.103023570607945
+Control variate (offered visit minutes),520.5816886505424,196.6277575196753,62.229221310227814

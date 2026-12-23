@@ -1,0 +1,6 @@
+{
+  "status": "NOT_OBSERVABLE_IN_DATASET",
+  "reason": "No explicit abandoned/left-queue records or patience-time field.",
+  "instructor_decision": "TODO: instructor decision on optional assumed patience sensitivity scenario.",
+  "baseline_policy": "No abandonment behavior included in baseline."
+}
