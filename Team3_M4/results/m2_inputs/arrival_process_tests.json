@@ -1,0 +1,26 @@
+{
+  "hourly_chi_square_statistic": 835.7375999999999,
+  "hourly_chi_square_pvalue": 4.265811964352457e-173,
+  "hourly_counts": {
+    "7": 160,
+    "8": 575,
+    "9": 536,
+    "10": 551,
+    "11": 546,
+    "12": 579,
+    "13": 566,
+    "14": 542,
+    "15": 562,
+    "16": 377,
+    "17": 6
+  },
+  "daily_count_mean": 54.94505494505494,
+  "daily_count_variance": 59.03028083028084,
+  "daily_overdispersion_variance_mean_ratio": 1.0743511111111113,
+  "daily_overdispersed_vs_poisson_descriptive": true,
+  "interpretation": "Rejects constant hourly arrival intensity if p<0.05; overdispersion ratio >1 indicates daily count variance exceeds Poisson mean. 15-minute variance/mean ratios are reported per bin; these are diagnostics, not proof of a Poisson process.",
+  "15min_bin_variance_mean_ratio_mean": 1.0353294332004528,
+  "15min_bin_variance_mean_ratio_median": 0.9955665024630542,
+  "15min_bins_ratio_below_1": 20,
+  "15min_bins_ratio_above_1": 20
+}

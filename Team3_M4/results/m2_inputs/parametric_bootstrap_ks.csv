@@ -1,0 +1,6 @@
+input,distribution,n,observed_KS,bootstrap_replicates,bootstrap_KS_pvalue,status
+Interarrival_within_day,Gamma,4642,0.0660725479798396,999,0.001,parametric bootstrap with fast MLE refit per replicate
+Triage_service_bounded,Scaled_Uniform,5000,,0,,bounded fit; constrained-family parametric bootstrap not implemented; AIC and bounded-support KS statistic reported
+Consultation_service,Weibull,5000,0.0443218218612662,999,0.001,parametric bootstrap with fast MLE refit per replicate
+Post_provider_tests_delay_proxy,Lognormal,3510,0.0599503331590504,999,0.001,parametric bootstrap with fast MLE refit per replicate
+Post_tests_discharge_delay_proxy,Exponential,5000,0.1542426046560388,999,0.001,parametric bootstrap with fast MLE refit per replicate
