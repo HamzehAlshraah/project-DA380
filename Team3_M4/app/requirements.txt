@@ -1,4 +1,0 @@
-streamlit==1.69.0
-simpy==4.1.1
-numpy
-pandas
