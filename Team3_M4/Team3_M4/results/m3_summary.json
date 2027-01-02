@@ -1,0 +1,88 @@
+{
+  "calibration": {
+    "target_wait_train": 50.89572571665695,
+    "overhead_min": 41.7,
+    "train_days": 60,
+    "test_days": 31
+  },
+  "replications": {
+    "n": 400,
+    "relative_half_width": {
+      "mean_total_wait": 0.04165470737278013,
+      "pct_within_5": 0.04829774610021957,
+      "time_in_system": 0.015395192875071607
+    }
+  },
+  "validation_ks": {
+    "D": 0.21091369370916735,
+    "p": 2.598494835045196e-60
+  },
+  "best_plan": {
+    "number": 5,
+    "registration": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "triage": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1
+    ],
+    "provider": [
+      1,
+      7,
+      9,
+      10,
+      10,
+      10,
+      9,
+      9,
+      10,
+      7,
+      1
+    ],
+    "cost": 612.6264387201604,
+    "pct_within_5": [
+      81.82660890729632,
+      1.1102765006011375
+    ],
+    "mean_total_wait": 4.2101249215368295,
+    "pct_balked": 0.0,
+    "pct_reneged": 0.4836830590679556,
+    "meets_80": true
+  },
+  "current_plan": {
+    "cost": 849.4834195595594,
+    "pct_within_5": [
+      23.33517441367665,
+      0.9601464096691371
+    ],
+    "mean_total_wait": 52.47173595377246,
+    "pct_reneged": 6.7975638627090555
+  },
+  "metamodel": {
+    "train": 375,
+    "test": 125,
+    "r2_test": 0.9628837187662328,
+    "mae_test_min": 4.844242983915817,
+    "mean_wait_test": 37.596801240094024
+  },
+  "seed": 380
+}

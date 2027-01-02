@@ -1,0 +1,18 @@
+{
+  "source_rows": 5000,
+  "source_columns": 57,
+  "unique_patient_ids": 5000,
+  "duplicate_patient_ids": 0,
+  "parsed_timestamp_counts": {
+    "ActualArrivalTime": 5000,
+    "CheckInTime": 5000,
+    "TriageCompleteTime": 5000,
+    "ProviderStartTime": 5000,
+    "ProviderEndTime": 5000,
+    "TestsCompleteTime": 5000,
+    "DischargeTime": 5000
+  },
+  "dates_observed": 91,
+  "abandonment_records_available": false,
+  "note": "No explicit left-queue indicator or patience-time observation is present. Dataset is used as previously accepted by the team; written instructor approval evidence remains TODO."
+}

@@ -1,0 +1,7 @@
+test,expected,actual,passed
+No arrivals,0 patients,0 patients,True
+One provider,wait and leavers rise sharply,"provider wait 411.3 min (base 62.5), reneged 26.0%",True
+Double demand,"about 2x arrivals, longer wait","arrivals 114.7 (base 58.3), wait 124.6 min",True
+Unlimited staff,"zero waiting, nobody leaves","wait 0.000 min, within 5 min 100.0%",True
+Frequent failures,registration wait rises,0.07 -> 2.94 min,True
+No balking/reneging,nobody leaves,"balked 0.0%, reneged 0.0%",True
